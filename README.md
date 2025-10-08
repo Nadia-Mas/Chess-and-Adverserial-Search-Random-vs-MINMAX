@@ -1,5 +1,7 @@
 # ♟️ AI Chess: Game Playing with Random & MinMax Strategies
 
+![AI Chess Board](https://upload.wikimedia.org/wikipedia/commons/9/9b/Chess_Board_Openings.jpg)
+
 ## 🎯 Learning Objectives
 - Implement **game-playing AI** using **adversarial search**
 - Build a full **chess board** with movement rules and turn logic
@@ -30,3 +32,7 @@ Adversarial Search · Game Playing · Evaluation Functions · AI Decision Making
 
 ## 🚀 Run
 Open the notebook and execute all cells to watch **RandomAI** or **MinMaxAI** play automatically for both White and Black.
+
+---
+
+> 🖼️ *Tip:* Replace the image link above with a screenshot from your notebook showing an actual AI-vs-AI game for a personalized README.
