@@ -1,6 +1,6 @@
 # ♟️ AI Chess: Game Playing with Random & MinMax Strategies
 
-![AI Chess Board](https://upload.wikimedia.org/wikipedia/commons/9/9b/Chess_Board_Openings.jpg)
+![AI Chess Board](https://github.com/Nadia-Mas/Chess-and-Adverserial-Search-Random-vs-MINMAX/tree/main#:~:text=8%20Commits-,ChessAI.png,-Rename%20ChatGPT%20Image)
 
 ## 🎯 Learning Objectives
 - Implement **game-playing AI** using **adversarial search**
