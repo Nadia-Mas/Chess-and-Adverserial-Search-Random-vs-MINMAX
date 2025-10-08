@@ -1,5 +1,5 @@
 # ♟️ AI Chess: Game Playing with Random & MinMax Strategies
-========================================
+
 Author: Nadia - Fatemeh Sadat Masoumi  
 University of Texas at San Antonio  
 Course: CS 3793 – Artificial Intelligence  
@@ -38,8 +38,9 @@ No external chess libraries are used — all logic and rules are implemented man
 ## 🧠 Concepts Covered
 Adversarial Search · Game Playing · Evaluation Functions · AI Decision Making
 
-## 🎥 Demo
-[![Watch the AI Chess Demo](https://raw.githubusercontent.com/Nadia-Mas/Chess-and-Adverserial-Search-Random-vs-MINMAX/main/REC-20251008182451.mp4)
+
+
+
 
 ## 🚀 Run
 Open the notebook and execute all cells to watch **RandomAI** or **MinMaxAI** play automatically for both White and Black.
