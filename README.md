@@ -1,0 +1,32 @@
+# ♟️ AI Chess: Game Playing with Random & MinMax Strategies
+
+## 🎯 Learning Objectives
+- Implement **game-playing AI** using **adversarial search**
+- Build a full **chess board** with movement rules and turn logic
+- Compare **RandomAI** vs **MinMaxAI** strategies in autonomous play
+
+## 🧩 Description
+This notebook implements a simplified chess engine and two AI players:
+- **RandomAI** – selects random valid moves  
+- **MinMaxAI** – applies a **2-ply adversarial MinMax search** to choose the best move  
+
+The notebook includes:
+- Chess board setup and display  
+- Legal move generation for all pieces  
+- Check, checkmate, and stalemate detection  
+- Turn-based automated gameplay with visual output  
+
+No external chess libraries are used — all logic and rules are implemented manually.
+
+## ⚙️ File Structure
+- `AI_Chess.ipynb` – complete implementation:  
+  - Board setup & rules  
+  - Move validation  
+  - RandomAI & MinMaxAI  
+  - Main game loop and evaluation  
+
+## 🧠 Concepts Covered
+Adversarial Search · Game Playing · Evaluation Functions · AI Decision Making
+
+## 🚀 Run
+Open the notebook and execute all cells to watch **RandomAI** or **MinMaxAI** play automatically for both White and Black.
