@@ -3,7 +3,7 @@
 Author: Nadia - Fatemeh Sadat Masoumi  
 University of Texas at San Antonio  
 Course: CS 3793 – Artificial Intelligence  
-Assignment 1 Project
+Assignment 2 Project
 ----------------------------------------
 <p align="center">
   <img src="https://raw.githubusercontent.com/Nadia-Mas/Chess-and-Adverserial-Search-Random-vs-MINMAX/main/ChessAI.png" width="300" alt="AI Chess Board"/>
