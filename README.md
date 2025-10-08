@@ -32,6 +32,10 @@ Adversarial Search · Game Playing · Evaluation Functions · AI Decision Making
 
 ## 🚀 Run
 Open the notebook and execute all cells to watch **RandomAI** or **MinMaxAI** play automatically for both White and Black.
+<video width="640" height="360" controls>
+  <source src="demo/ai_chess.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 
 ---
 
