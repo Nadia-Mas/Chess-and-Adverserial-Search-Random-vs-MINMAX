@@ -1,6 +1,9 @@
 # ♟️ AI Chess: Game Playing with Random & MinMax Strategies
 
-![AI Chess Board](https://github.com/Nadia-Mas/Chess-and-Adverserial-Search-Random-vs-MINMAX/tree/main#:~:text=8%20Commits-,ChessAI.png,-Rename%20ChatGPT%20Image)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Nadia-Mas/Chess-and-Adverserial-Search-Random-vs-MINMAX/main/ChessAI.png" width="300" alt="AI Chess Board"/>
+</p>
+
 
 ## 🎯 Learning Objectives
 - Implement **game-playing AI** using **adversarial search**
@@ -30,13 +33,8 @@ No external chess libraries are used — all logic and rules are implemented man
 ## 🧠 Concepts Covered
 Adversarial Search · Game Playing · Evaluation Functions · AI Decision Making
 
+## 🎥 Demo
+[![Watch the AI Chess Demo](https://raw.githubusercontent.com/Nadia-Mas/Chess-and-Adverserial-Search-Random-vs-MINMAX/main/REC-20251008182451.mp4)
+
 ## 🚀 Run
 Open the notebook and execute all cells to watch **RandomAI** or **MinMaxAI** play automatically for both White and Black.
-<video width="640" height="360" controls>
-  <source src="https://github.com/Nadia-Mas/Chess-and-Adverserial-Search-Random-vs-MINMAX/blob/main/REC-20251008182451.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
-
----
-
-> 🖼️ *Tip:* Replace the image link above with a screenshot from your notebook showing an actual AI-vs-AI game for a personalized README.
