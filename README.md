@@ -35,19 +35,19 @@ No external chess libraries are used — all logic and rules are implemented man
   - RandomAI & MinMaxAI  
   - Main game loop and evaluation  
 
-## 🧠 Concepts Covered
-Adversarial Search · Game Playing · Evaluation Functions · AI Decision Making
 
-💡 Author’s Note This project was created as part of my AI coursework to explore practical applications of graph-based search algorithms.
-If you find this useful for learning or demonstration —
+💡 **Author’s Note**  
+This project was developed by **Nadia** as part of **CS 3793 – Artificial Intelligence** at the **University of Texas at San Antonio (UTSA)**.  
+It explores how classical adversarial search principles can be applied to build intelligent agents that make strategic decisions in a competitive game environment — in this case, chess ♟️.
 
-⭐ Give it a star (it helps me fight the algorithm!)
-🤖 May your BFS never get stuck in loops,
-🚀 and may your A* always find the shortest path!
-💾 If you break the code, don’t worry — that’s just “feature exploration.” 😉
-☕ Built with caffeine, curiosity, and a touch of chaos!
+If you found this project useful or inspiring:  
+⭐ **Give it a star** — it helps more learners discover it!  
 
-Stay awesome and keep coding! 💻✨
+🤖 May your MinMax always converge,  
+🚀 and may your RandomAI learn some strategy along the way.  
+☕ Built with curiosity, long nights, and plenty of caffeine.  
+
+Stay curious and keep coding! 💻✨
 
 
 
